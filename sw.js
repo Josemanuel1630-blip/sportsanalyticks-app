@@ -1,7 +1,7 @@
-/* SportsAnalyticks: service worker for the installable app.
+/* LineCarat: service worker for the installable app.
    - Page and data (live-data/): network first, so the latest numbers win; the last copy is kept for offline use.
    - Built files (assets/) and photos (media/): cache first, since their names change when they change. */
-const CACHE = "sa-app-v1";
+const CACHE = "sa-app-v2";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png"];
 const MAX_ENTRIES = 400;
 

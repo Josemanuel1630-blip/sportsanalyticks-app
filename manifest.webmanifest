@@ -1,6 +1,6 @@
 {
-  "name": "SportsAnalyticks",
-  "short_name": "SportsAnalyticks",
+  "name": "LineCarat",
+  "short_name": "LineCarat",
   "description": "Estadísticas, probabilidades y cuotas de NBA, NHL, NFL, fútbol y MLB.",
   "lang": "es",
   "start_url": "./",

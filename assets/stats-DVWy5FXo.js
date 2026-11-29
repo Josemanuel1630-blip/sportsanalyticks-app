@@ -1,0 +1,1 @@
+function e(e,t,n){let r=0,i=0;for(let a of e)a===t?i++:(n===`over`?a>t:a<t)&&r++;let a=e.length-i;return{hits:r,n:e.length,pushes:i,rate:a>0?r/a:null}}export{e as t};

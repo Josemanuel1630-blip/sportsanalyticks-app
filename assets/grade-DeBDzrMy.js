@@ -1,0 +1,1 @@
+function e(e,t,n){if(!Number.isFinite(e)||!Number.isFinite(t)||t<2||e<1||e>t)return null;let r=1-(e-1)/(t-1),i=n===`over`?r:1-r;return i>=.8?`A`:i>=.6?`B`:i>=.4?`C`:i>=.2?`D`:`F`}export{e as t};
